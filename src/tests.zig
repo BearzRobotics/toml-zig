@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: LGPL-2.0-or-later
 //! Tests derived from the examples in the TOML 1.0.0 specification
 //! (https://toml.io/en/v1.0.0) and from its stated invalid cases.
 

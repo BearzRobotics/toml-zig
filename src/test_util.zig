@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: LGPL-2.0-or-later
 //! Helpers shared by the test files.
 
 const std = @import("std");

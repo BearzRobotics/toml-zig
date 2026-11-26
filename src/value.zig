@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: LGPL-2.0-or-later
 //! The TOML data model: values, tables, arrays and datetimes.
 //!
 //! Ownership: every `Value`, `Table` and `Array` reachable from a `Document`

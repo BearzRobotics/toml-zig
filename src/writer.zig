@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: LGPL-2.0-or-later
 //! Serializes a table tree back to TOML text.
 //!
 //! Output is deterministic: keys appear in insertion order, scalar and dotted

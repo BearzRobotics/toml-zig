@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: LGPL-2.0-or-later
 //! Runs the decoder cases of the official TOML conformance suite,
 //! https://github.com/toml-lang/toml-test, which is not vendored:
 //!
