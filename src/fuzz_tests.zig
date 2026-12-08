@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: LGPL-2.0-or-later
+// SPDX-License-Identifier: LGPL-2.1-or-later WITH Simple-Library-Usage-exception
 //! A seeded mutation fuzz test: damage valid documents at random and require
 //! that whatever still parses is written back without loss. The seed is fixed,
 //! so a failure repeats; raise `iterations` for a longer run.

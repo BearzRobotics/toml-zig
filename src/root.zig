@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: LGPL-2.0-or-later
+// SPDX-License-Identifier: LGPL-2.1-or-later WITH Simple-Library-Usage-exception
 //! toml-zig: a TOML 1.1.0 (and 1.0.0) parser and writer.
 //!
 //! ```zig

@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: LGPL-2.0-or-later
+// SPDX-License-Identifier: LGPL-2.1-or-later WITH Simple-Library-Usage-exception
 //! Runs the decoder cases of the official TOML conformance suite,
 //! https://github.com/toml-lang/toml-test, which is not vendored:
 //!

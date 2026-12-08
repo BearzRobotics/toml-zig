@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: LGPL-2.0-or-later
+// SPDX-License-Identifier: LGPL-2.1-or-later WITH Simple-Library-Usage-exception
 //! Keeps docs/manpages/toml-syntax.5.md honest: every ```toml block in it must parse.
 //! Built as its own test module (see build.zig) because the guide lives
 //! outside src/ and is handed in as an anonymous import.

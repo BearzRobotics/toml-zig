@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: LGPL-2.0-or-later
+// SPDX-License-Identifier: LGPL-2.1-or-later WITH Simple-Library-Usage-exception
 //! The examples of docs/api.md as tests, run by `zig build test`. These are
 //! copies made by hand: nothing compares them with the Markdown, so change
 //! both together.

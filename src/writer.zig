@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: LGPL-2.0-or-later
+// SPDX-License-Identifier: LGPL-2.1-or-later WITH Simple-Library-Usage-exception
 //! Serializes a table tree back to TOML text.
 //!
 //! Output is deterministic: keys appear in insertion order, scalar and dotted

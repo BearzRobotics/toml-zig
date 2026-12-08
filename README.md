@@ -29,7 +29,10 @@ var doc3 = try toml.Document.parse(gpa, text, .{ .version = .v1_0 }, &diag);
 
 Copyright (c) 2026 Dakota James Owen Keeler.
 
-toml-zig is free software under the GNU Library General Public License, version 2
-or (at your option) any later version (`LGPL-2.0-or-later`). It comes with no
-warranty. See `LICENSE`. Releases made before this change were published
-under the MIT License.
+toml-zig is free software under the GNU Lesser General Public License, version
+2.1 or (at your option) any later version, with the Simple Library Usage
+Exception (`LGPL-2.1-or-later WITH Simple-Library-Usage-exception`).
+The exception lets you link it, also statically, into a program under terms of
+your choice, if you give prominent notice that the program uses toml-zig, and
+include its copyright notice among any the program displays. It comes with no
+warranty. See `LICENSE`. Releases made before this change were published under the MIT License.

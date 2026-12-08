@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: LGPL-2.0-or-later
+// SPDX-License-Identifier: LGPL-2.1-or-later WITH Simple-Library-Usage-exception
 //! Parse/write baseline. Run with `zig build bench` (ReleaseFast).
 //!
 //! Generates a deterministic TOML document of roughly the requested size and

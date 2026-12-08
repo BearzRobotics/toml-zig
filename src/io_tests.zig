@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: LGPL-2.0-or-later
+// SPDX-License-Identifier: LGPL-2.1-or-later WITH Simple-Library-Usage-exception
 //! Tests of the std.Io.Reader / std.Io.Writer boundary: short reads, reads
 //! that fail part-way, tiny writer buffers and writers that fail part-way.
 //! These are independent of how the parser consumes its input, so they must

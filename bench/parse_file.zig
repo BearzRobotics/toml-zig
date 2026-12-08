@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: LGPL-2.0-or-later
+// SPDX-License-Identifier: LGPL-2.1-or-later WITH Simple-Library-Usage-exception
 //! A tiny command line program for comparing builds of the parser with
 //! external tools such as `poop` (https://github.com/andrewrk/poop), which
 //! measures whole processes (wall time, CPU cycles, instructions, cache and

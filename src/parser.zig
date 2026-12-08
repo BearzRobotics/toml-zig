@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: LGPL-2.0-or-later
+// SPDX-License-Identifier: LGPL-2.1-or-later WITH Simple-Library-Usage-exception
 //! TOML 1.1.0 and 1.0.0 parser. References: https://toml.io/en/v1.1.0 and
 //! https://toml.io/en/v1.0.0 (ABNF: toml.abnf in the toml-lang/toml repository).
 //!
